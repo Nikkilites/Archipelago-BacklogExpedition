@@ -52,8 +52,11 @@ A medley island is an Island where doing everything on it is required to get the
 
 ### Creating and using the YAML
 - Create your Template YAML using the Generate Template Option in your local install of AP.
-  - Make sure you have the newest version of the BEx AP World installed
-  - The Options Creator is not compatible with BEx for multiple reasons. I recommend using the Template given by the above process
+  - Make sure you have the newest version of the BEx AP World installed.
+  - The Options Creator is not compatible with BEx for multiple reasons. I recommend using the Template given by the above process.
+- Take some time to get accustomed to the Template and the different options.
+  - The default YAML is set up in a way that will show a bunch of base use cases.
+  - If you want to, you can generate a seed with this default YAML and check it out on the website to see how the different options function.
 - Please note that options should never be deleted from the YAML!
   - If options are deleted, you risk your seed generating with default YAML options, including example games.
   - If you don't need certain options, please leave them empty or at 0 to make sure this does not happen.
